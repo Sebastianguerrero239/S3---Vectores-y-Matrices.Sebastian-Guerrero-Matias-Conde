@@ -11,6 +11,8 @@ int main() {
     float mayorEstudiante[ESTUDIANTES], menorEstudiante[ESTUDIANTES];
     float mayorAsignatura[ASIGNATURAS], menorAsignatura[ASIGNATURAS];
     int aprobados[ASIGNATURAS] = {0}, reprobados[ASIGNATURAS] = {0};
+   int i,j;
+   float suma
    
    
    
