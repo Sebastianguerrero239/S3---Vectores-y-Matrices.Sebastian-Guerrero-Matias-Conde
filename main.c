@@ -13,7 +13,9 @@ int main() {
     int aprobados[ASIGNATURAS] = {0}, reprobados[ASIGNATURAS] = {0};
    int i,j;
    float suma
-   
+    for (i = 0; i < ESTUDIANTES; i++) {
+        printf("\nEstudiante %d:\n", i + 1);
+        for (j = 0; j < ASIGNATURAS; j++) {
    
    
    
