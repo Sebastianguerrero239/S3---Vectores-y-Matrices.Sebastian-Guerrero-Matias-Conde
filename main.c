@@ -16,8 +16,36 @@ int main() {
     for (i = 0; i < ESTUDIANTES; i++) {
         printf("\nEstudiante %d:\n", i + 1);
         for (j = 0; j < ASIGNATURAS; j++) {
-   
-   
+   do {
+                printf("Ingrese la calificacion de la asignatura %d (0 a 10): ", j + 1);
+                scanf("%f", &calificaciones[i][j]);
+
+                if (calificaciones[i][j] < 0 || calificaciones[i][j] > 10) {
+                    printf("Error: la calificacion debe estar entre 0 y 10.\n");
+                }
+            } while (calificaciones[i][j] < 0 || calificaciones[i][j] > 10);
+        }
+    }
+       for (i = 0; i < ESTUDIANTES; i++) {
+        suma = 0;
+        mayorEstudiante[i] = calificaciones[i][0];
+        menorEstudiante[i] = calificaciones[i][0];
+
+        for (j = 0; j < ASIGNATURAS; j++) {
+            suma += calificaciones[i][j];
+
+            if (calificaciones[i][j] > mayorEstudiante[i]) {
+                mayorEstudiante[i] = calificaciones[i][j];
+            }
+
+            if (calificaciones[i][j] < menorEstudiante[i]) {
+                menorEstudiante[i] = calificaciones[i][j];
+            }
+        }
+
+        promedioEstudiante[i] = suma / ASIGNATURAS;
+    }
+    
    
    
    
